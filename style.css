@@ -183,16 +183,6 @@ footer.site a { color: #c3cde0; margin: 0 0.5rem; }
 .chapter-list li { break-inside: avoid; margin-bottom: 0.45rem; }
 @media (max-width: 640px) { .chapter-list { columns: 1; } .hero h1 { font-size: 1.9rem; } }
 
-/* ---- Read-aloud pilot (Web Speech API) ---- */
-.listen-bar { display: flex; align-items: center; gap: 0.6rem; margin: 0.25rem 0 1.5rem; }
-.listen-btn { font: inherit; font-size: 0.9rem; padding: 0.35rem 0.9rem; border: 1px solid var(--gold); border-radius: 999px; background: #fff; color: #8a6d1a; cursor: pointer; }
-.listen-btn:hover { background: #f4eedd; }
-.listen-rate { font-size: 0.85rem; color: var(--muted); }
-.listen-rate select { font: inherit; font-size: 0.85rem; }
-.listen-note { flex-basis: 100%; font-size: 0.85rem; color: var(--muted); }
-.listen-bar { flex-wrap: wrap; }
-.speaking { background: #f4eedd; border-radius: 4px; }
-
 /* ---- Parables divider page ---- */
 .parable-list { list-style: none; padding-left: 0; margin-top: 1.5rem; }
 .parable-list li { margin-bottom: 1.1rem; }
